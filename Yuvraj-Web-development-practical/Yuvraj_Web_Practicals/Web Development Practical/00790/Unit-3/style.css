@@ -1,0 +1,16 @@
+/* Colours and fonts used on this page */
+*{box-sizing:border-box}
+body{margin:0;background:#f3f4fb;color:#1c2340;font-family:"Segoe UI",system-ui,sans-serif;line-height:1.6}
+h1,h2{font-family:"Trebuchet MS",sans-serif;line-height:1.25;margin-top:0}
+button{font:inherit;cursor:pointer;border:2px solid #2f3e9e;border-radius:6px;padding:9px 16px;background:#2f3e9e;color:#fff}
+button:hover{background:#c2255c;border-color:#c2255c}
+input,select{font:inherit;width:100%;padding:8px;border:1px solid #9aa3cf;border-radius:6px}
+body{padding:24px}
+.card{max-width:340px;margin:auto;background:#fff;border:3px solid #2f3e9e;border-radius:16px;overflow:hidden;text-align:center;padding-bottom:22px}
+.card.selected{background:#fdeaf1;border-color:#c2255c}
+header{background:#2f3e9e;color:#fff;padding:14px;font-weight:bold}
+img{width:150px;height:150px;object-fit:cover;border-radius:50%;border:4px solid #c2255c;margin:20px 0 10px}
+h1{font-size:1.5rem;margin-bottom:8px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;text-align:left;margin:0 24px 18px}
+dt{font-weight:bold}
+dd{margin:0}

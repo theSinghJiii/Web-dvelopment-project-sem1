@@ -1,0 +1,15 @@
+/* Colours and fonts used on this page */
+*{box-sizing:border-box}
+body{margin:0;background:#f3f4fb;color:#1c2340;font-family:"Segoe UI",system-ui,sans-serif;line-height:1.6}
+h1,h2{font-family:"Trebuchet MS",sans-serif;line-height:1.25;margin-top:0}
+button{font:inherit;cursor:pointer;border:2px solid #2f3e9e;border-radius:6px;padding:9px 16px;background:#2f3e9e;color:#fff}
+button:hover{background:#c2255c;border-color:#c2255c}
+input,select{font:inherit;width:100%;padding:8px;border:1px solid #9aa3cf;border-radius:6px}
+body{padding:24px}
+main{display:grid;grid-template-columns:240px 1fr;max-width:780px;margin:auto;background:#fff;border-radius:12px;overflow:hidden}
+.info{background:#2f3e9e;color:#fff;padding:28px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:28px;align-content:start}
+.wide{grid-column:1/-1}
+.terms input{width:auto;margin-right:8px}
+#message{color:#c2255c;font-weight:bold;margin:0}
+@media (max-width:640px){main,form{grid-template-columns:1fr}}

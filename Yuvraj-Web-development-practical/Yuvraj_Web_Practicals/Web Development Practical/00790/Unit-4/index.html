@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Calculator</h1>
+  <output id="result">Enter two numbers</output>
+  <div class="row">
+    <label>First number<input id="a" type="number" step="any"></label>
+    <label>Second number<input id="b" type="number" step="any"></label>
+  </div>
+  <div class="keys">
+    <button data-op="add" aria-label="Add">+</button>
+    <button data-op="subtract" aria-label="Subtract">−</button>
+    <button data-op="multiply" aria-label="Multiply">×</button>
+    <button data-op="divide" aria-label="Divide">÷</button>
+  </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
